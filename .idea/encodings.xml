@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-consumer-demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-consumer-demo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-provider-demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-provider-demo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-springboot-consumer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-springboot-consumer/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-springboot-provider/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/rpc-springboot-provider/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/demo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-framework/rpc-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-framework/rpc-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-framework/rpc-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-framework/rpc-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-framework/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-framework/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-manager/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/rpc-manager/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rpc/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-consumer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-consumer/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-provider/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/krpc-provider/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/version6/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

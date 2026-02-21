@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="krpc-core" />
+        <module name="rpc-springboot-provider" />
+        <module name="rpc-common" />
+        <module name="rpc-springboot-consumer" />
+        <module name="rpc-manager" />
+        <module name="krpc-api" />
+        <module name="demo" />
+        <module name="krpc-consumer" />
+        <module name="rpc-framework" />
+        <module name="krpc-common" />
+        <module name="rpc-provider-demo" />
+        <module name="krpc-provider" />
+        <module name="rpc-api" />
+        <module name="rpc-consumer-demo" />
+        <module name="rpc-core" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
